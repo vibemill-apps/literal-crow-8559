@@ -14,3 +14,4 @@ export const suggestedPrompts = [
   "I'm stuck on this calculus problem: ∫x² dx",
   "What is the difference between correlation and causation?"
 ];
+// hmm
